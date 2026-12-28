@@ -2,6 +2,18 @@
 
 A mod for the ZX Spectrum Next of the Spectrum game Spy Hunter. It runs the game from the original tape image, by the original's rules and at its speed. The vehicles are hardware sprites with no colour clash, the road is on Layer 2 in new colours, both move on every frame, and the AY chip plays the effects. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/1-weapons-van.png" width="256" height="192" alt="The car behind the van, with its ramps down"> <img src="docs/screenshots/2-crash.png" width="256" height="192" alt="A crash at the side of a divided road"> <img src="docs/screenshots/3-road.png" width="256" height="192" alt="The car and another vehicle on the road between the trees">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Spy Hunter Enhancer](https://spun.nextbestnetwork.com/catalogue/3n7f10). On a Next with SPUN:
+
+```
+.spun get 3n7f10
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/3n7f10/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/spy_hunter](https://www.stalepixels.com/dev/spooge/spy_hunter/).
+
 ## Start it
 
 Open `SpyHunter.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `SPYHUNTE.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
