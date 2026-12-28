@@ -1,0 +1,12 @@
+main.c
+host/host.asm
+host/pictures.c
+disk/far.c
+../lib/gitinit2gameshit/src/mem/sp_far8.c
+../lib/gitinit2gameshit/src/mem/sp_far8_ptr.c
+../lib/gitinit2gameshit/src/mem/sp_mmu_slot_get.c
+../lib/gitinit2gameshit/src/mem/sp_mmu_slot_map.c
+../lib/gitinit2gameshit/src/mem/sp_peek.c
+@../lib/gitinit2gameshit/src/file/sp_file_map_load.lst
+@../lib/gitinit2gameshit/src/file/sp_nex_fd.lst
+@../lib/gitinit2gameshit/src/file/sp_nex_map_load.lst

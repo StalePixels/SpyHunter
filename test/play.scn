@@ -1,0 +1,9 @@
+put $SPY_PROJECT/build/$SPY_BUILD/SpyHunter.nex /spy/SpyHunter.nex
+put $SPY_PROJECT/original/SPYHUNTE.TAP /spy/SPYHUNTE.TAP
+autostart CD "/spy"
+autostart .nexload SpyHunter.nex
+no-network
+mame -nothrottle
+seconds 75
+timeout 60
+keytiming 0.25 0.6 0.6
